@@ -1,0 +1,43 @@
+# Build directories
+build/
+Builds/
+cmake-build-*/
+
+# IDE files
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+*.vs/
+.vscode/
+
+# JUCE artifacts
+JuceLibraryCode/
+*.component
+*.vst3
+*.vst
+*.aax
+*.au
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.dylib
+*.so
+*.exe
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# Windows
+Thumbs.db
+*.user
+*.suo
+
+# Temporary files
+*.tmp
+*.temp
+*~
